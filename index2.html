@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>02-01-2025</title>
+    <style>
+        form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h2>Kalkulator kosztów montażu</h2>
+        <label for="szerokośćs">Szerokość pomieszczenia (m):</label>
+        <br>
+        <input type="number" id="area" name="szerokość" required>
+        <br><br>
+        <label for="długość">Długość pomieszczenia (m):</label>
+        <br>
+        <input type="number" id="length" name="długość" required>
+        <br><br>
+        <p> Typ panelu:</p>
+        <input type="radio" id="panelA" name="panel" value="A" required>
+        <label for="panelA">Panele laminowane</label>
+        <input type="radio" id="panelB" name="panel" value="B" required>
+        <label for="panelB">Panele winylowe</label>
+        <input type="radio" id="panelC" name="panel" value="C" required>
+        <label for="panelC">Deska podłogowa</label><br><br>
+        <button type="submit">Oblicz</button>
+    </form>
+</body>
+</html>

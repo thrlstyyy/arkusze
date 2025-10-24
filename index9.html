@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>09-01-2025</title>
+    <style>
+        form {
+            align-items: center;
+            margin-top: 20px;
+            text-align: center;
+        }
+        h2 {
+            text-align: center;
+        }
+        p {
+            text-align: center;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h2>Dołacz do naszego zespołu!</h2>
+            <P>Wpisz sowje dane do formularza:</P>
+            <label for="nazwisko">Nazwisko:</label>
+            <input type="text" id="nazwisko" name="nazwisko">
+            <label for="imie">Imię:</label>
+            <input type="text" id="imie" name="imie">
+            <label for="funkcja" >Funkcja:</label>
+            <select id="funkcja" name="funkcja" placeholer="uczestnik">
+                <option value="uczestnik">uczestnik</option>
+                <option value="przewodnik">przewodnik</option>
+                <option value="zaopatrzeniowiec">zaopatrzeniowiec</option>
+                <option value="organizator">organiztor</option>
+                <option value="ratownik">ratownik</option>
+            </select>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <input type="submit" value="Dodaj">
+    </form>
+</body>
+</html>
